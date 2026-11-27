@@ -1,4 +1,5 @@
 # EX01 Developing a Simple Webserver
+
 ## Date: 27/11/2026
 
 ## AIM:
@@ -125,4 +126,5 @@ httpd.serve_forever()
 ![alt text](<Screenshot 2026-11-27 140315.png>)
 
 ## RESULT:
+
 The program for implementing simple webserver is executed successfully.
